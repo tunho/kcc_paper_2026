@@ -1,0 +1,46 @@
+# ---- Virtual environment ----
+venv/
+.venv/
+
+# ---- Datasets / extracted frames (large, YouTube-derived; not redistributable) ----
+extracted_bad/
+extracted_good/
+extracted_unknown/
+잘못된 자세/
+downloaded_videos/
+temp_video/
+data/
+unknown/
+
+# ---- Third-party cloned repository (reference only) ----
+PyTorch-BayesianCNN/
+
+# ---- Model weights / checkpoints ----
+*.pth
+checkpoints_sync/
+
+# ---- Large pretrained model assets (download separately) ----
+*.task
+
+# ---- Video files ----
+*.mp4
+*.avi
+*.mov
+
+# ---- Papers / personal documents (excluded for privacy) ----
+*.pdf
+*.hwp
+초안.md
+초안1.md
+최종안1.md
+manuscript_draft.md
+
+# ---- Python cache ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/

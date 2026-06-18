@@ -1,0 +1,56 @@
+{
+    "0.1": {
+        "3_class_accuracy": 71.68,
+        "id_correct": 577,
+        "ood_correct": 147,
+        "total_samples": 1010
+    },
+    "0.2": {
+        "3_class_accuracy": 68.42,
+        "id_correct": 586,
+        "ood_correct": 105,
+        "total_samples": 1010
+    },
+    "0.3": {
+        "3_class_accuracy": 65.45,
+        "id_correct": 594,
+        "ood_correct": 67,
+        "total_samples": 1010
+    },
+    "0.4": {
+        "3_class_accuracy": 63.17,
+        "id_correct": 602,
+        "ood_correct": 36,
+        "total_samples": 1010
+    },
+    "0.5": {
+        "3_class_accuracy": 61.19,
+        "id_correct": 607,
+        "ood_correct": 11,
+        "total_samples": 1010
+    },
+    "0.6": {
+        "3_class_accuracy": 60.79,
+        "id_correct": 611,
+        "ood_correct": 3,
+        "total_samples": 1010
+    },
+    "0.7": {
+        "3_class_accuracy": 61.09,
+        "id_correct": 617,
+        "ood_correct": 0,
+        "total_samples": 1010
+    },
+    "0.8": {
+        "3_class_accuracy": 61.39,
+        "id_correct": 620,
+        "ood_correct": 0,
+        "total_samples": 1010
+    },
+    "0.9": {
+        "3_class_accuracy": 62.18,
+        "id_correct": 628,
+        "ood_correct": 0,
+        "total_samples": 1010
+    }
+}

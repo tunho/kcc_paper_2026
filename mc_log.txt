@@ -1,0 +1,16 @@
+🚀 [Phase 1] Training BCNN Models for 5 Folds...
+✅ Fold 1 trained.
+✅ Fold 2 trained.
+✅ Fold 3 trained.
+✅ Fold 4 trained.
+✅ Fold 5 trained.
+
+🚀 [Phase 2] Evaluating MC Samples...
+ -> MC   1 | Acc: 85.53% | AUC(Ent): 0.7394
+ -> MC   5 | Acc: 86.45% | AUC(Ent): 0.7479
+ -> MC  10 | Acc: 86.84% | AUC(Ent): 0.7427
+ -> MC  20 | Acc: 87.00% | AUC(Ent): 0.7521
+ -> MC  30 | Acc: 86.84% | AUC(Ent): 0.7486
+ -> MC  50 | Acc: 87.15% | AUC(Ent): 0.7488
+ -> MC 100 | Acc: 86.85% | AUC(Ent): 0.7477
+✅ Saved ablation_mc_samples.png to 논문_그래프/

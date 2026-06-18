@@ -1,0 +1,222 @@
+Loading GRAND 5-MODEL FAIR OOD Benchmark Data with Group-Awareness...
+In-Distribution: 712 (Groups: 64) | OOD (Unknown): 298
+🚀 STARTING TRUE BAYESIAN OOD BENCHMARK WITH FAIR GROUP-SPLIT
+
+=======================================================
+  🔁 DROPOUT = 0.1 BENCHMARK START
+=======================================================
+
+--- Dropout 0.1 | Fold [1/5] ---
+[Dropout 0.1] [ResNet-1D (Fair CNN)] ID Acc: 98.87% | ID Ent: 0.0014 | OOD Ent: 0.0827 | OOD AUROC(ent): 0.3849 | OOD AUPR(ent): 0.6872
+[Dropout 0.1] [ConvNeXt-1D (Fair Modern)] ID Acc: 97.18% | ID Ent: 0.1128 | OOD Ent: 0.0268 | OOD AUROC(ent): 0.0794 | OOD AUPR(ent): 0.4430
+[Dropout 0.1] [Transformer-1D (Attention)] ID Acc: 100.00% | ID Ent: 0.4237 | OOD Ent: 0.3385 | OOD AUROC(ent): 0.4340 | OOD AUPR(ent): 0.6467
+[Dropout 0.1] [Mamba-1D (2025 SSM)] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0579 | OOD AUROC(ent): 0.7165 | OOD AUPR(ent): 0.8788
+[Dropout 0.1] [Proposed BCNN (Bayesian)] ID Acc: 98.87% | ID Ent: 0.0107 | OOD Ent: 0.1112 | OOD AUROC(ent): 0.4928 | OOD AUPR(ent): 0.7391
+
+--- Dropout 0.1 | Fold [2/5] ---
+[Dropout 0.1] [ResNet-1D (Fair CNN)] ID Acc: 99.25% | ID Ent: 0.0129 | OOD Ent: 0.0766 | OOD AUROC(ent): 0.8434 | OOD AUPR(ent): 0.9050
+[Dropout 0.1] [ConvNeXt-1D (Fair Modern)] ID Acc: 93.28% | ID Ent: 0.0830 | OOD Ent: 0.0475 | OOD AUROC(ent): 0.5515 | OOD AUPR(ent): 0.6792
+[Dropout 0.1] [Transformer-1D (Attention)] ID Acc: 100.00% | ID Ent: 0.1870 | OOD Ent: 0.3364 | OOD AUROC(ent): 0.6778 | OOD AUPR(ent): 0.7806
+[Dropout 0.1] [Mamba-1D (2025 SSM)] ID Acc: 93.28% | ID Ent: 0.0071 | OOD Ent: 0.0408 | OOD AUROC(ent): 0.6233 | OOD AUPR(ent): 0.8007
+[Dropout 0.1] [Proposed BCNN (Bayesian)] ID Acc: 88.81% | ID Ent: 0.0719 | OOD Ent: 0.0193 | OOD AUROC(ent): 0.5724 | OOD AUPR(ent): 0.6675
+
+--- Dropout 0.1 | Fold [3/5] ---
+[Dropout 0.1] [ResNet-1D (Fair CNN)] ID Acc: 88.81% | ID Ent: 0.0428 | OOD Ent: 0.0570 | OOD AUROC(ent): 0.7657 | OOD AUPR(ent): 0.8206
+[Dropout 0.1] [ConvNeXt-1D (Fair Modern)] ID Acc: 100.00% | ID Ent: 0.0072 | OOD Ent: 0.0631 | OOD AUROC(ent): 0.6398 | OOD AUPR(ent): 0.7890
+[Dropout 0.1] [Transformer-1D (Attention)] ID Acc: 99.25% | ID Ent: 0.1458 | OOD Ent: 0.2731 | OOD AUROC(ent): 0.6792 | OOD AUPR(ent): 0.7825
+[Dropout 0.1] [Mamba-1D (2025 SSM)] ID Acc: 61.19% | ID Ent: 0.0173 | OOD Ent: 0.0346 | OOD AUROC(ent): 0.5399 | OOD AUPR(ent): 0.7264
+[Dropout 0.1] [Proposed BCNN (Bayesian)] ID Acc: 97.01% | ID Ent: 0.0679 | OOD Ent: 0.0390 | OOD AUROC(ent): 0.6057 | OOD AUPR(ent): 0.6985
+
+--- Dropout 0.1 | Fold [4/5] ---
+[Dropout 0.1] [ResNet-1D (Fair CNN)] ID Acc: 100.00% | ID Ent: 0.0056 | OOD Ent: 0.0987 | OOD AUROC(ent): 0.7700 | OOD AUPR(ent): 0.8891
+[Dropout 0.1] [ConvNeXt-1D (Fair Modern)] ID Acc: 99.25% | ID Ent: 0.0003 | OOD Ent: 0.0532 | OOD AUROC(ent): 0.8509 | OOD AUPR(ent): 0.9330
+[Dropout 0.1] [Transformer-1D (Attention)] ID Acc: 99.25% | ID Ent: 0.1186 | OOD Ent: 0.2640 | OOD AUROC(ent): 0.7314 | OOD AUPR(ent): 0.8357
+[Dropout 0.1] [Mamba-1D (2025 SSM)] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0387 | OOD AUROC(ent): 0.6571 | OOD AUPR(ent): 0.8480
+[Dropout 0.1] [Proposed BCNN (Bayesian)] ID Acc: 99.25% | ID Ent: 0.0004 | OOD Ent: 0.0998 | OOD AUROC(ent): 0.9556 | OOD AUPR(ent): 0.9806
+
+--- Dropout 0.1 | Fold [5/5] ---
+[Dropout 0.1] [ResNet-1D (Fair CNN)] ID Acc: 67.67% | ID Ent: 0.0014 | OOD Ent: 0.0206 | OOD AUROC(ent): 0.7604 | OOD AUPR(ent): 0.8579
+[Dropout 0.1] [ConvNeXt-1D (Fair Modern)] ID Acc: 67.67% | ID Ent: 0.0003 | OOD Ent: 0.0015 | OOD AUROC(ent): 0.7271 | OOD AUPR(ent): 0.8043
+[Dropout 0.1] [Transformer-1D (Attention)] ID Acc: 66.92% | ID Ent: 0.0121 | OOD Ent: 0.0276 | OOD AUROC(ent): 0.7629 | OOD AUPR(ent): 0.8278
+[Dropout 0.1] [Mamba-1D (2025 SSM)] ID Acc: 67.67% | ID Ent: 0.0017 | OOD Ent: 0.0083 | OOD AUROC(ent): 0.8184 | OOD AUPR(ent): 0.8773
+[Dropout 0.1] [Proposed BCNN (Bayesian)] ID Acc: 67.67% | ID Ent: 0.0005 | OOD Ent: 0.0124 | OOD AUROC(ent): 0.8453 | OOD AUPR(ent): 0.8957
+
+=======================================================
+  🏆 FINAL 5-MODEL FAIR OOD BENCHMARK (Dropout 0.1)
+=======================================================
+ResNet-1D (Fair CNN)               
+ - In-Dist Accuracy : 90.92%
+ - Warning Power (OOD Entropy) : 0.0671 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0543
+ - OOD AUROC (Entropy Score)   : 0.7049 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.8320 (High is BEST)
+ConvNeXt-1D (Fair Modern)          
+ - In-Dist Accuracy : 91.48%
+ - Warning Power (OOD Entropy) : 0.0384 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +-0.0023
+ - OOD AUROC (Entropy Score)   : 0.5697 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7297 (High is BEST)
+Transformer-1D (Attention)         
+ - In-Dist Accuracy : 93.08%
+ - Warning Power (OOD Entropy) : 0.2479 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0705
+ - OOD AUROC (Entropy Score)   : 0.6571 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7747 (High is BEST)
+Mamba-1D (2025 SSM)                
+ - In-Dist Accuracy : 84.43%
+ - Warning Power (OOD Entropy) : 0.0361 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0308
+ - OOD AUROC (Entropy Score)   : 0.6710 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.8263 (High is BEST)
+Proposed BCNN (Bayesian)           
+ - In-Dist Accuracy : 90.32%
+ - Warning Power (OOD Entropy) : 0.0563 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0260
+ - OOD AUROC (Entropy Score)   : 0.6944 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7963 (High is BEST)
+
+=======================================================
+  🔁 DROPOUT = 0.3 BENCHMARK START
+=======================================================
+
+--- Dropout 0.3 | Fold [1/5] ---
+[Dropout 0.3] [ResNet-1D (Fair CNN)] ID Acc: 98.87% | ID Ent: 0.0002 | OOD Ent: 0.0548 | OOD AUROC(ent): 0.7005 | OOD AUPR(ent): 0.8545
+[Dropout 0.3] [ConvNeXt-1D (Fair Modern)] ID Acc: 92.66% | ID Ent: 0.2108 | OOD Ent: 0.0180 | OOD AUROC(ent): 0.0424 | OOD AUPR(ent): 0.4218
+[Dropout 0.3] [Transformer-1D (Attention)] ID Acc: 100.00% | ID Ent: 0.4695 | OOD Ent: 0.4365 | OOD AUROC(ent): 0.4661 | OOD AUPR(ent): 0.6303
+[Dropout 0.3] [Mamba-1D (2025 SSM)] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0544 | OOD AUROC(ent): 0.5848 | OOD AUPR(ent): 0.8104
+[Dropout 0.3] [Proposed BCNN (Bayesian)] ID Acc: 98.87% | ID Ent: 0.0056 | OOD Ent: 0.1167 | OOD AUROC(ent): 0.4568 | OOD AUPR(ent): 0.7324
+
+--- Dropout 0.3 | Fold [2/5] ---
+[Dropout 0.3] [ResNet-1D (Fair CNN)] ID Acc: 94.03% | ID Ent: 0.0235 | OOD Ent: 0.0827 | OOD AUROC(ent): 0.7351 | OOD AUPR(ent): 0.8392
+[Dropout 0.3] [ConvNeXt-1D (Fair Modern)] ID Acc: 94.78% | ID Ent: 0.0528 | OOD Ent: 0.0533 | OOD AUROC(ent): 0.5782 | OOD AUPR(ent): 0.7138
+[Dropout 0.3] [Transformer-1D (Attention)] ID Acc: 100.00% | ID Ent: 0.1880 | OOD Ent: 0.3297 | OOD AUROC(ent): 0.6958 | OOD AUPR(ent): 0.7940
+[Dropout 0.3] [Mamba-1D (2025 SSM)] ID Acc: 93.28% | ID Ent: 0.0094 | OOD Ent: 0.0820 | OOD AUROC(ent): 0.6197 | OOD AUPR(ent): 0.8029
+[Dropout 0.3] [Proposed BCNN (Bayesian)] ID Acc: 94.03% | ID Ent: 0.0391 | OOD Ent: 0.1314 | OOD AUROC(ent): 0.7415 | OOD AUPR(ent): 0.8471
+
+--- Dropout 0.3 | Fold [3/5] ---
+[Dropout 0.3] [ResNet-1D (Fair CNN)] ID Acc: 80.60% | ID Ent: 0.1235 | OOD Ent: 0.0618 | OOD AUROC(ent): 0.5930 | OOD AUPR(ent): 0.6837
+[Dropout 0.3] [ConvNeXt-1D (Fair Modern)] ID Acc: 100.00% | ID Ent: 0.0112 | OOD Ent: 0.0604 | OOD AUROC(ent): 0.6928 | OOD AUPR(ent): 0.8169
+[Dropout 0.3] [Transformer-1D (Attention)] ID Acc: 92.54% | ID Ent: 0.1563 | OOD Ent: 0.2698 | OOD AUROC(ent): 0.6584 | OOD AUPR(ent): 0.7661
+[Dropout 0.3] [Mamba-1D (2025 SSM)] ID Acc: 88.06% | ID Ent: 0.0477 | OOD Ent: 0.0439 | OOD AUROC(ent): 0.5291 | OOD AUPR(ent): 0.7020
+[Dropout 0.3] [Proposed BCNN (Bayesian)] ID Acc: 95.52% | ID Ent: 0.1133 | OOD Ent: 0.0835 | OOD AUROC(ent): 0.6098 | OOD AUPR(ent): 0.7174
+
+--- Dropout 0.3 | Fold [4/5] ---
+[Dropout 0.3] [ResNet-1D (Fair CNN)] ID Acc: 99.25% | ID Ent: 0.0049 | OOD Ent: 0.0488 | OOD AUROC(ent): 0.9531 | OOD AUPR(ent): 0.9682
+[Dropout 0.3] [ConvNeXt-1D (Fair Modern)] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.0493 | OOD AUROC(ent): 0.8603 | OOD AUPR(ent): 0.9344
+[Dropout 0.3] [Transformer-1D (Attention)] ID Acc: 99.25% | ID Ent: 0.1191 | OOD Ent: 0.2705 | OOD AUROC(ent): 0.7381 | OOD AUPR(ent): 0.8087
+[Dropout 0.3] [Mamba-1D (2025 SSM)] ID Acc: 100.00% | ID Ent: 0.0018 | OOD Ent: 0.0520 | OOD AUROC(ent): 0.7559 | OOD AUPR(ent): 0.8994
+[Dropout 0.3] [Proposed BCNN (Bayesian)] ID Acc: 99.25% | ID Ent: 0.0005 | OOD Ent: 0.1814 | OOD AUROC(ent): 0.9571 | OOD AUPR(ent): 0.9832
+
+--- Dropout 0.3 | Fold [5/5] ---
+[Dropout 0.3] [ResNet-1D (Fair CNN)] ID Acc: 67.67% | ID Ent: 0.0125 | OOD Ent: 0.0304 | OOD AUROC(ent): 0.5359 | OOD AUPR(ent): 0.7401
+[Dropout 0.3] [ConvNeXt-1D (Fair Modern)] ID Acc: 69.17% | ID Ent: 0.0085 | OOD Ent: 0.0039 | OOD AUROC(ent): 0.8388 | OOD AUPR(ent): 0.8765
+[Dropout 0.3] [Transformer-1D (Attention)] ID Acc: 66.17% | ID Ent: 0.0088 | OOD Ent: 0.0180 | OOD AUROC(ent): 0.7498 | OOD AUPR(ent): 0.8385
+[Dropout 0.3] [Mamba-1D (2025 SSM)] ID Acc: 67.67% | ID Ent: 0.0039 | OOD Ent: 0.0104 | OOD AUROC(ent): 0.7745 | OOD AUPR(ent): 0.8417
+[Dropout 0.3] [Proposed BCNN (Bayesian)] ID Acc: 67.67% | ID Ent: 0.0036 | OOD Ent: 0.0157 | OOD AUROC(ent): 0.8118 | OOD AUPR(ent): 0.8646
+
+=======================================================
+  🏆 FINAL 5-MODEL FAIR OOD BENCHMARK (Dropout 0.3)
+=======================================================
+ResNet-1D (Fair CNN)               
+ - In-Dist Accuracy : 88.08%
+ - Warning Power (OOD Entropy) : 0.0557 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0228
+ - OOD AUROC (Entropy Score)   : 0.7035 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.8171 (High is BEST)
+ConvNeXt-1D (Fair Modern)          
+ - In-Dist Accuracy : 91.32%
+ - Warning Power (OOD Entropy) : 0.0370 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +-0.0197
+ - OOD AUROC (Entropy Score)   : 0.6025 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7527 (High is BEST)
+Transformer-1D (Attention)         
+ - In-Dist Accuracy : 91.59%
+ - Warning Power (OOD Entropy) : 0.2649 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0766
+ - OOD AUROC (Entropy Score)   : 0.6616 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7675 (High is BEST)
+Mamba-1D (2025 SSM)                
+ - In-Dist Accuracy : 89.80%
+ - Warning Power (OOD Entropy) : 0.0485 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0360
+ - OOD AUROC (Entropy Score)   : 0.6528 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.8113 (High is BEST)
+Proposed BCNN (Bayesian)           
+ - In-Dist Accuracy : 91.07%
+ - Warning Power (OOD Entropy) : 0.1057 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0733
+ - OOD AUROC (Entropy Score)   : 0.7154 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.8289 (High is BEST)
+
+=======================================================
+  🔁 DROPOUT = 0.5 BENCHMARK START
+=======================================================
+
+--- Dropout 0.5 | Fold [1/5] ---
+[Dropout 0.5] [ResNet-1D (Fair CNN)] ID Acc: 98.87% | ID Ent: 0.0010 | OOD Ent: 0.1367 | OOD AUROC(ent): 0.6903 | OOD AUPR(ent): 0.8488
+[Dropout 0.5] [ConvNeXt-1D (Fair Modern)] ID Acc: 98.31% | ID Ent: 0.0342 | OOD Ent: 0.0243 | OOD AUROC(ent): 0.2151 | OOD AUPR(ent): 0.5020
+[Dropout 0.5] [Transformer-1D (Attention)] ID Acc: 100.00% | ID Ent: 0.4700 | OOD Ent: 0.4223 | OOD AUROC(ent): 0.4900 | OOD AUPR(ent): 0.6195
+[Dropout 0.5] [Mamba-1D (2025 SSM)] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0388 | OOD AUROC(ent): 0.5697 | OOD AUPR(ent): 0.8071
+[Dropout 0.5] [Proposed BCNN (Bayesian)] ID Acc: 98.87% | ID Ent: 0.0294 | OOD Ent: 0.1171 | OOD AUROC(ent): 0.5173 | OOD AUPR(ent): 0.7317
+
+--- Dropout 0.5 | Fold [2/5] ---
+[Dropout 0.5] [ResNet-1D (Fair CNN)] ID Acc: 95.52% | ID Ent: 0.0139 | OOD Ent: 0.0345 | OOD AUROC(ent): 0.6326 | OOD AUPR(ent): 0.7688
+[Dropout 0.5] [ConvNeXt-1D (Fair Modern)] ID Acc: 94.78% | ID Ent: 0.0433 | OOD Ent: 0.0726 | OOD AUROC(ent): 0.6162 | OOD AUPR(ent): 0.7626
+[Dropout 0.5] [Transformer-1D (Attention)] ID Acc: 90.30% | ID Ent: 0.1854 | OOD Ent: 0.2809 | OOD AUROC(ent): 0.6290 | OOD AUPR(ent): 0.7391
+[Dropout 0.5] [Mamba-1D (2025 SSM)] ID Acc: 93.28% | ID Ent: 0.0146 | OOD Ent: 0.0583 | OOD AUROC(ent): 0.6180 | OOD AUPR(ent): 0.7812
+[Dropout 0.5] [Proposed BCNN (Bayesian)] ID Acc: 74.63% | ID Ent: 0.1839 | OOD Ent: 0.0606 | OOD AUROC(ent): 0.5328 | OOD AUPR(ent): 0.6394
+
+--- Dropout 0.5 | Fold [3/5] ---
+[Dropout 0.5] [ResNet-1D (Fair CNN)] ID Acc: 96.27% | ID Ent: 0.1089 | OOD Ent: 0.1728 | OOD AUROC(ent): 0.6777 | OOD AUPR(ent): 0.7848
+[Dropout 0.5] [ConvNeXt-1D (Fair Modern)] ID Acc: 100.00% | ID Ent: 0.0114 | OOD Ent: 0.0418 | OOD AUROC(ent): 0.6538 | OOD AUPR(ent): 0.7780
+[Dropout 0.5] [Transformer-1D (Attention)] ID Acc: 100.00% | ID Ent: 0.1531 | OOD Ent: 0.2792 | OOD AUROC(ent): 0.6915 | OOD AUPR(ent): 0.8161
+[Dropout 0.5] [Mamba-1D (2025 SSM)] ID Acc: 59.70% | ID Ent: 0.0046 | OOD Ent: 0.0414 | OOD AUROC(ent): 0.5146 | OOD AUPR(ent): 0.7679
+[Dropout 0.5] [Proposed BCNN (Bayesian)] ID Acc: 85.07% | ID Ent: 0.2100 | OOD Ent: 0.1789 | OOD AUROC(ent): 0.6172 | OOD AUPR(ent): 0.7089
+
+--- Dropout 0.5 | Fold [4/5] ---
+[Dropout 0.5] [ResNet-1D (Fair CNN)] ID Acc: 100.00% | ID Ent: 0.0052 | OOD Ent: 0.0575 | OOD AUROC(ent): 0.7856 | OOD AUPR(ent): 0.8870
+[Dropout 0.5] [ConvNeXt-1D (Fair Modern)] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.0596 | OOD AUROC(ent): 0.8676 | OOD AUPR(ent): 0.9403
+[Dropout 0.5] [Transformer-1D (Attention)] ID Acc: 99.25% | ID Ent: 0.1202 | OOD Ent: 0.2665 | OOD AUROC(ent): 0.7379 | OOD AUPR(ent): 0.8421
+[Dropout 0.5] [Mamba-1D (2025 SSM)] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.0435 | OOD AUROC(ent): 0.7410 | OOD AUPR(ent): 0.8893
+[Dropout 0.5] [Proposed BCNN (Bayesian)] ID Acc: 99.25% | ID Ent: 0.0001 | OOD Ent: 0.1823 | OOD AUROC(ent): 0.9425 | OOD AUPR(ent): 0.9783
+
+--- Dropout 0.5 | Fold [5/5] ---
+[Dropout 0.5] [ResNet-1D (Fair CNN)] ID Acc: 67.67% | ID Ent: 0.0033 | OOD Ent: 0.0406 | OOD AUROC(ent): 0.8289 | OOD AUPR(ent): 0.9167
+[Dropout 0.5] [ConvNeXt-1D (Fair Modern)] ID Acc: 69.92% | ID Ent: 0.0165 | OOD Ent: 0.0157 | OOD AUROC(ent): 0.7664 | OOD AUPR(ent): 0.8345
+[Dropout 0.5] [Transformer-1D (Attention)] ID Acc: 66.92% | ID Ent: 0.0073 | OOD Ent: 0.0213 | OOD AUROC(ent): 0.7384 | OOD AUPR(ent): 0.8396
+[Dropout 0.5] [Mamba-1D (2025 SSM)] ID Acc: 67.67% | ID Ent: 0.0032 | OOD Ent: 0.0091 | OOD AUROC(ent): 0.8188 | OOD AUPR(ent): 0.8732
+[Dropout 0.5] [Proposed BCNN (Bayesian)] ID Acc: 67.67% | ID Ent: 0.0077 | OOD Ent: 0.0341 | OOD AUROC(ent): 0.6174 | OOD AUPR(ent): 0.8102
+
+=======================================================
+  🏆 FINAL 5-MODEL FAIR OOD BENCHMARK (Dropout 0.5)
+=======================================================
+ResNet-1D (Fair CNN)               
+ - In-Dist Accuracy : 91.67%
+ - Warning Power (OOD Entropy) : 0.0884 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0619
+ - OOD AUROC (Entropy Score)   : 0.7230 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.8412 (High is BEST)
+ConvNeXt-1D (Fair Modern)          
+ - In-Dist Accuracy : 92.60%
+ - Warning Power (OOD Entropy) : 0.0428 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0217
+ - OOD AUROC (Entropy Score)   : 0.6238 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7635 (High is BEST)
+Transformer-1D (Attention)         
+ - In-Dist Accuracy : 91.29%
+ - Warning Power (OOD Entropy) : 0.2540 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0668
+ - OOD AUROC (Entropy Score)   : 0.6574 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7713 (High is BEST)
+Mamba-1D (2025 SSM)                
+ - In-Dist Accuracy : 84.13%
+ - Warning Power (OOD Entropy) : 0.0382 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0337
+ - OOD AUROC (Entropy Score)   : 0.6524 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.8237 (High is BEST)
+Proposed BCNN (Bayesian)           
+ - In-Dist Accuracy : 85.10%
+ - Warning Power (OOD Entropy) : 0.1146 (High is SAFE)
+ - Entropy Gap (OOD vs ID)     : +0.0284
+ - OOD AUROC (Entropy Score)   : 0.6454 (High is BEST)
+ - OOD AUPR  (Entropy Score)   : 0.7737 (High is BEST)

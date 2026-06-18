@@ -1,0 +1,40 @@
+
+--- Benchmarking: BCNN1D ---
+ >> Total Parameters: 1,477,826
+ Fold 1 | Acc: 91.97% | AUROC(Ent): 0.6212 | AUROC(Eng): 0.6471
+ Fold 2 | Acc: 100.00% | AUROC(Ent): 0.8716 | AUROC(Eng): 0.8435
+ Fold 3 | Acc: 99.59% | AUROC(Ent): 0.6951 | AUROC(Eng): 0.6754
+ Fold 4 | Acc: 82.44% | AUROC(Ent): 0.6046 | AUROC(Eng): 0.6296
+ Fold 5 | Acc: 48.15% | AUROC(Ent): 0.7452 | AUROC(Eng): 0.7423
+
+--- Benchmarking: ResNet1D ---
+ >> Total Parameters: 1,808,258
+ Fold 1 | Acc: 91.97% | AUROC(Ent): 0.7426 | AUROC(Eng): 0.7330
+ Fold 2 | Acc: 100.00% | AUROC(Ent): 0.8935 | AUROC(Eng): 0.9053
+ Fold 3 | Acc: 99.18% | AUROC(Ent): 0.5277 | AUROC(Eng): 0.4783
+ Fold 4 | Acc: 91.60% | AUROC(Ent): 0.6714 | AUROC(Eng): 0.6382
+ Fold 5 | Acc: 51.85% | AUROC(Ent): 0.6903 | AUROC(Eng): 0.6898
+
+--- Benchmarking: ConvNeXt1D ---
+ >> Total Parameters: 102,722
+ Fold 1 | Acc: 98.54% | AUROC(Ent): 0.7226 | AUROC(Eng): 0.7024
+ Fold 2 | Acc: 100.00% | AUROC(Ent): 0.9466 | AUROC(Eng): 0.9302
+ Fold 3 | Acc: 99.18% | AUROC(Ent): 0.5177 | AUROC(Eng): 0.5224
+ Fold 4 | Acc: 98.47% | AUROC(Ent): 0.6697 | AUROC(Eng): 0.6589
+ Fold 5 | Acc: 54.32% | AUROC(Ent): 0.8190 | AUROC(Eng): 0.8188
+
+--- Benchmarking: Transformer1D ---
+ >> Total Parameters: 90,818
+ Fold 1 | Acc: 95.62% | AUROC(Ent): 0.4617 | AUROC(Eng): 0.4589
+ Fold 2 | Acc: 100.00% | AUROC(Ent): 0.8408 | AUROC(Eng): 0.8399
+ Fold 3 | Acc: 99.18% | AUROC(Ent): 0.4441 | AUROC(Eng): 0.4375
+ Fold 4 | Acc: 98.47% | AUROC(Ent): 0.4255 | AUROC(Eng): 0.3987
+ Fold 5 | Acc: 46.91% | AUROC(Ent): 0.6835 | AUROC(Eng): 0.6773
+
+--- Benchmarking: Mamba1D ---
+ >> Total Parameters: 75,586
+ Fold 1 | Acc: 95.62% | AUROC(Ent): 0.7087 | AUROC(Eng): 0.7118
+ Fold 2 | Acc: 100.00% | AUROC(Ent): 0.8214 | AUROC(Eng): 0.8150
+ Fold 3 | Acc: 99.59% | AUROC(Ent): 0.6042 | AUROC(Eng): 0.5972
+ Fold 4 | Acc: 100.00% | AUROC(Ent): 0.7882 | AUROC(Eng): 0.7827
+ Fold 5 | Acc: 46.91% | AUROC(Ent): 0.3990 | AUROC(Eng): 0.3405

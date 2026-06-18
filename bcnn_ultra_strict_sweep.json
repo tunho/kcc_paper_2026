@@ -1,0 +1,62 @@
+{
+    "0.01": {
+        "3_class_accuracy": 72.57,
+        "id_correct_detected": 522,
+        "ood_rejected": 211,
+        "id_false_rejected": 143
+    },
+    "0.02": {
+        "3_class_accuracy": 73.47,
+        "id_correct_detected": 547,
+        "ood_rejected": 195,
+        "id_false_rejected": 116
+    },
+    "0.03": {
+        "3_class_accuracy": 73.66,
+        "id_correct_detected": 557,
+        "ood_rejected": 187,
+        "id_false_rejected": 106
+    },
+    "0.04": {
+        "3_class_accuracy": 72.87,
+        "id_correct_detected": 562,
+        "ood_rejected": 174,
+        "id_false_rejected": 100
+    },
+    "0.05": {
+        "3_class_accuracy": 72.87,
+        "id_correct_detected": 567,
+        "ood_rejected": 169,
+        "id_false_rejected": 94
+    },
+    "0.06": {
+        "3_class_accuracy": 72.57,
+        "id_correct_detected": 568,
+        "ood_rejected": 165,
+        "id_false_rejected": 93
+    },
+    "0.07": {
+        "3_class_accuracy": 72.67,
+        "id_correct_detected": 572,
+        "ood_rejected": 162,
+        "id_false_rejected": 89
+    },
+    "0.08": {
+        "3_class_accuracy": 72.67,
+        "id_correct_detected": 574,
+        "ood_rejected": 160,
+        "id_false_rejected": 87
+    },
+    "0.09": {
+        "3_class_accuracy": 72.28,
+        "id_correct_detected": 576,
+        "ood_rejected": 154,
+        "id_false_rejected": 85
+    },
+    "0.1": {
+        "3_class_accuracy": 71.68,
+        "id_correct_detected": 577,
+        "ood_rejected": 147,
+        "id_false_rejected": 84
+    }
+}

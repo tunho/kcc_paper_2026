@@ -1,0 +1,486 @@
+
+🚀 STARTING LOSO OOD BENCHMARK (Binary-Trained BCNN)
+Subjects for LOSO: ['C2wukpt28Ko_end', 'HJalZheRx5A', 'JDNMjvidw7g_end_false', 'false_10', 'false_18', 'false_19', 'false_21', 'false_23', 'false_24', 'false_29', 'false_3', 'false_30', 'false_31', 'false_32', 'false_33', 'false_34', 'false_35', 'false_36', 'false_37', 'false_38', 'false_39', 'false_4', 'false_40', 'false_41', 'false_42', 'false_43', 'false_44', 'false_45', 'false_46', 'false_47', 'false_48', 'false_49', 'false_50', 'false_51', 'false_52', 'false_53', 'false_54', 'false_55', 'false_56', 'false_57', 'false_58', 'false_59', 'false_6', 'false_60', 'false_61', 'false_62', 'false_63', 'false_64', 'false_65', 'false_66', 'false_67', 'false_68', 'false_69', 'false_70', 'false_71', 'false_72', 'false_73', 'false_74', 'false_75', 'false_8', 'false_9', 'jSHEjB_3sRA_end', 'urOSaROmTIk_end', 'xOEMoCdK6x8_end']
+Total Unknown Data (OOD): 298
+
+--- Fold [1/64] | Subject Out: C2wukpt28Ko_end ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.1758
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.2476
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.2481
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.2509
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.2549
+
+--- Fold [2/64] | Subject Out: HJalZheRx5A ---
+ [MC 1  ] ID Acc: 98.87% | ID Ent: 0.0133 | OOD Ent: 0.1239
+ [MC 15 ] ID Acc: 98.87% | ID Ent: 0.0202 | OOD Ent: 0.1508
+ [MC 30 ] ID Acc: 98.87% | ID Ent: 0.0220 | OOD Ent: 0.1519
+ [MC 50 ] ID Acc: 98.87% | ID Ent: 0.0234 | OOD Ent: 0.1501
+ [MC 100] ID Acc: 98.87% | ID Ent: 0.0245 | OOD Ent: 0.1523
+
+--- Fold [3/64] | Subject Out: JDNMjvidw7g_end_false ---
+ [MC 1  ] ID Acc: 0.00% | ID Ent: 0.0000 | OOD Ent: 0.0026
+ [MC 15 ] ID Acc: 0.00% | ID Ent: 0.0001 | OOD Ent: 0.0032
+ [MC 30 ] ID Acc: 0.00% | ID Ent: 0.0000 | OOD Ent: 0.0033
+ [MC 50 ] ID Acc: 0.00% | ID Ent: 0.0001 | OOD Ent: 0.0032
+ [MC 100] ID Acc: 0.00% | ID Ent: 0.0001 | OOD Ent: 0.0034
+
+--- Fold [4/64] | Subject Out: false_10 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1374
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1872
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1887
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1926
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1904
+
+--- Fold [5/64] | Subject Out: false_18 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1600
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2253
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2256
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2271
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2289
+
+--- Fold [6/64] | Subject Out: false_19 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2755
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3011
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3020
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3002
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3034
+
+--- Fold [7/64] | Subject Out: false_21 ---
+ [MC 1  ] ID Acc: 0.00% | ID Ent: 0.6746 | OOD Ent: 0.2201
+ [MC 15 ] ID Acc: 0.00% | ID Ent: 0.6392 | OOD Ent: 0.2977
+ [MC 30 ] ID Acc: 0.00% | ID Ent: 0.6257 | OOD Ent: 0.2960
+ [MC 50 ] ID Acc: 0.00% | ID Ent: 0.6237 | OOD Ent: 0.3010
+ [MC 100] ID Acc: 0.00% | ID Ent: 0.6306 | OOD Ent: 0.2985
+
+--- Fold [8/64] | Subject Out: false_23 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.1324
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1647
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.1711
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.1715
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.1704
+
+--- Fold [9/64] | Subject Out: false_24 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3081
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.4239
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4257
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4295
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.4285
+
+--- Fold [10/64] | Subject Out: false_29 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4491
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4897
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4906
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.4909
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4903
+
+--- Fold [11/64] | Subject Out: false_3 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2234
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2373
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2390
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2396
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2409
+
+--- Fold [12/64] | Subject Out: false_30 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1294
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1624
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1661
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1646
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1647
+
+--- Fold [13/64] | Subject Out: false_31 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1144
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1740
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1662
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1725
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1752
+
+--- Fold [14/64] | Subject Out: false_32 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3065
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4271
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4382
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4396
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4409
+
+--- Fold [15/64] | Subject Out: false_33 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2496
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3647
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3664
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3721
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3703
+
+--- Fold [16/64] | Subject Out: false_34 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2275
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2578
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2561
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2549
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2573
+
+--- Fold [17/64] | Subject Out: false_35 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2175
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2674
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2698
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2699
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2701
+
+--- Fold [18/64] | Subject Out: false_36 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5278
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5567
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5587
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5574
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5580
+
+--- Fold [19/64] | Subject Out: false_37 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4184
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4631
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4645
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4670
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4667
+
+--- Fold [20/64] | Subject Out: false_38 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1761
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2236
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2213
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2242
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2246
+
+--- Fold [21/64] | Subject Out: false_39 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1618
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2019
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1996
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2009
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2022
+
+--- Fold [22/64] | Subject Out: false_4 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2394
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2939
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2974
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2983
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2984
+
+--- Fold [23/64] | Subject Out: false_40 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0806
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1207
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1241
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1251
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1265
+
+--- Fold [24/64] | Subject Out: false_41 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1962
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2484
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2539
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2573
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2552
+
+--- Fold [25/64] | Subject Out: false_42 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1157
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1672
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1723
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1739
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1717
+
+--- Fold [26/64] | Subject Out: false_43 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0870
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1071
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1063
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1076
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1081
+
+--- Fold [27/64] | Subject Out: false_44 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1560
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1896
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1889
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1887
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1900
+
+--- Fold [28/64] | Subject Out: false_45 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1399
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1753
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1748
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1798
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1776
+
+--- Fold [29/64] | Subject Out: false_46 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4521
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5161
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5170
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5180
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5202
+
+--- Fold [30/64] | Subject Out: false_47 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4638
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.4927
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.4927
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.4963
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.4953
+
+--- Fold [31/64] | Subject Out: false_48 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0928
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1356
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1359
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1364
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1379
+
+--- Fold [32/64] | Subject Out: false_49 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1258
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2185
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2152
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2147
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2139
+
+--- Fold [33/64] | Subject Out: false_50 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1116
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1381
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1393
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1407
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1405
+
+--- Fold [34/64] | Subject Out: false_51 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0918
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1287
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1273
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1303
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1296
+
+--- Fold [35/64] | Subject Out: false_52 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1389
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2551
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2621
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2600
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2595
+
+--- Fold [36/64] | Subject Out: false_53 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3209
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3460
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3461
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3462
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3460
+
+--- Fold [37/64] | Subject Out: false_54 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1724
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2095
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2104
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2173
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2160
+
+--- Fold [38/64] | Subject Out: false_55 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0918
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1216
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1211
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1253
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1263
+
+--- Fold [39/64] | Subject Out: false_56 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1015
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1440
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1445
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1456
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1481
+
+--- Fold [40/64] | Subject Out: false_57 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2161
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2404
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2408
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2407
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2415
+
+--- Fold [41/64] | Subject Out: false_58 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0012 | OOD Ent: 0.2820
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0028 | OOD Ent: 0.3283
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0029 | OOD Ent: 0.3221
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0034 | OOD Ent: 0.3268
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0036 | OOD Ent: 0.3272
+
+--- Fold [42/64] | Subject Out: false_59 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1426
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1686
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1683
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1677
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1701
+
+--- Fold [43/64] | Subject Out: false_6 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1097
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1884
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1876
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1860
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1894
+
+--- Fold [44/64] | Subject Out: false_60 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1664
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2298
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2369
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2369
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2345
+
+--- Fold [45/64] | Subject Out: false_61 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2888
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0003 | OOD Ent: 0.3536
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0002 | OOD Ent: 0.3586
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0003 | OOD Ent: 0.3577
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0006 | OOD Ent: 0.3595
+
+--- Fold [46/64] | Subject Out: false_62 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3482
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0224 | OOD Ent: 0.3711
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0253 | OOD Ent: 0.3705
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0345 | OOD Ent: 0.3711
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0333 | OOD Ent: 0.3729
+
+--- Fold [47/64] | Subject Out: false_63 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2967
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3425
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3416
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3427
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.3445
+
+--- Fold [48/64] | Subject Out: false_64 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2081
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2505
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2491
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2529
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2541
+
+--- Fold [49/64] | Subject Out: false_65 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0943
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1287
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1280
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1256
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1289
+
+--- Fold [50/64] | Subject Out: false_66 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1169
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1469
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1491
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1519
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1509
+
+--- Fold [51/64] | Subject Out: false_67 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1447
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2007
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2032
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2045
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2053
+
+--- Fold [52/64] | Subject Out: false_68 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5164
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5583
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5613
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5615
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.5625
+
+--- Fold [53/64] | Subject Out: false_69 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0501
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0584
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0575
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0583
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0581
+
+--- Fold [54/64] | Subject Out: false_70 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1634
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2202
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2228
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2262
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2256
+
+--- Fold [55/64] | Subject Out: false_71 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1506
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1629
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1648
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1635
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1635
+
+--- Fold [56/64] | Subject Out: false_72 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0773
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.1049
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1110
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0028 | OOD Ent: 0.1107
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0001 | OOD Ent: 0.1100
+
+--- Fold [57/64] | Subject Out: false_73 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1287
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1617
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1677
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1649
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1671
+
+--- Fold [58/64] | Subject Out: false_74 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1240
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1610
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1615
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1604
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1628
+
+--- Fold [59/64] | Subject Out: false_75 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1826
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2503
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2617
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2643
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2610
+
+--- Fold [60/64] | Subject Out: false_8 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2138
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2861
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2914
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2938
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.2924
+
+--- Fold [61/64] | Subject Out: false_9 ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.0939
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1240
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1236
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1252
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0000 | OOD Ent: 0.1271
+
+--- Fold [62/64] | Subject Out: jSHEjB_3sRA_end ---
+ [MC 1  ] ID Acc: 80.95% | ID Ent: 0.1904 | OOD Ent: 0.0862
+ [MC 15 ] ID Acc: 82.54% | ID Ent: 0.2678 | OOD Ent: 0.1019
+ [MC 30 ] ID Acc: 80.95% | ID Ent: 0.2780 | OOD Ent: 0.1006
+ [MC 50 ] ID Acc: 80.95% | ID Ent: 0.2781 | OOD Ent: 0.1028
+ [MC 100] ID Acc: 82.54% | ID Ent: 0.2747 | OOD Ent: 0.1017
+
+--- Fold [63/64] | Subject Out: urOSaROmTIk_end ---
+ [MC 1  ] ID Acc: 100.00% | ID Ent: 0.0005 | OOD Ent: 0.1541
+ [MC 15 ] ID Acc: 100.00% | ID Ent: 0.0013 | OOD Ent: 0.2056
+ [MC 30 ] ID Acc: 100.00% | ID Ent: 0.0018 | OOD Ent: 0.2109
+ [MC 50 ] ID Acc: 100.00% | ID Ent: 0.0016 | OOD Ent: 0.2070
+ [MC 100] ID Acc: 100.00% | ID Ent: 0.0026 | OOD Ent: 0.2106
+
+--- Fold [64/64] | Subject Out: xOEMoCdK6x8_end ---
+ [MC 1  ] ID Acc: 85.71% | ID Ent: 0.1084 | OOD Ent: 0.0825
+ [MC 15 ] ID Acc: 88.57% | ID Ent: 0.1389 | OOD Ent: 0.1091
+ [MC 30 ] ID Acc: 88.57% | ID Ent: 0.1377 | OOD Ent: 0.1131
+ [MC 50 ] ID Acc: 88.57% | ID Ent: 0.1333 | OOD Ent: 0.1115
+ [MC 100] ID Acc: 88.57% | ID Ent: 0.1360 | OOD Ent: 0.1114
+
+=======================================================
+  🏆 FINAL LOSO OOD RESULTS: MC STABILITY 🏆  
+=======================================================
+MC Sampling Count: 1
+ - Avg LOSO Accuracy: 96.34%
+ - Avg ID Entropy   : 0.0154
+ - Avg OOD Entropy  : 0.1930
+ - Entropy Gap      : 0.1776
+-----------------------------------
+MC Sampling Count: 15
+ - Avg LOSO Accuracy: 96.41%
+ - Avg ID Entropy   : 0.0171
+ - Avg OOD Entropy  : 0.2389
+ - Entropy Gap      : 0.2218
+-----------------------------------
+MC Sampling Count: 30
+ - Avg LOSO Accuracy: 96.38%
+ - Avg ID Entropy   : 0.0171
+ - Avg OOD Entropy  : 0.2403
+ - Entropy Gap      : 0.2232
+-----------------------------------
+MC Sampling Count: 50
+ - Avg LOSO Accuracy: 96.38%
+ - Avg ID Entropy   : 0.0172
+ - Avg OOD Entropy  : 0.2415
+ - Entropy Gap      : 0.2243
+-----------------------------------
+MC Sampling Count: 100
+ - Avg LOSO Accuracy: 96.41%
+ - Avg ID Entropy   : 0.0173
+ - Avg OOD Entropy  : 0.2420
+ - Entropy Gap      : 0.2247
+-----------------------------------

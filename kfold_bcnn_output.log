@@ -1,0 +1,27 @@
+nohup: ignoring input
+Loading and Anatomically Normalizing all pose sequences...
+Total Normalized Sequences Loaded: 786
+Training on device: cuda | Using 5-Fold Stratified CV
+
+--- Fold [1/5] ---
+ -> Testing on 158 unseen, normalized variations | Fold Accuracy: 100.00%
+
+--- Fold [2/5] ---
+ -> Testing on 157 unseen, normalized variations | Fold Accuracy: 94.90%
+
+--- Fold [3/5] ---
+ -> Testing on 157 unseen, normalized variations | Fold Accuracy: 97.45%
+
+--- Fold [4/5] ---
+ -> Testing on 157 unseen, normalized variations | Fold Accuracy: 98.73%
+
+--- Fold [5/5] ---
+ -> Testing on 157 unseen, normalized variations | Fold Accuracy: 95.54%
+
+====================================
+🎉 FINAL 5-FOLD NORMALIZED ACCURACY: 97.32%
+⏳ Total Time Taken: 0:00:14.936998
+====================================
+
+Training final deployable model on 100% of data...
+✅ Final Model saved as bcnn_premium_final.pth

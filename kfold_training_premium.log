@@ -1,0 +1,52 @@
+2026-04-05 18:22:13,996 - Loading and Anatomically Normalizing all pose sequences...
+2026-04-05 18:22:17,772 - Total Normalized Sequences Loaded: 786
+2026-04-05 18:22:17,826 - Training on device: cuda | Using 5-Fold Stratified CV
+2026-04-05 18:22:17,829 - 
+--- Fold [1/5] ---
+2026-04-05 18:22:21,569 -  -> Testing on 158 unseen, normalized variations | Fold Accuracy: 100.00%
+2026-04-05 18:22:21,570 - 
+--- Fold [2/5] ---
+2026-04-05 18:22:24,428 -  -> Testing on 157 unseen, normalized variations | Fold Accuracy: 94.90%
+2026-04-05 18:22:24,428 - 
+--- Fold [3/5] ---
+2026-04-05 18:22:27,247 -  -> Testing on 157 unseen, normalized variations | Fold Accuracy: 97.45%
+2026-04-05 18:22:27,247 - 
+--- Fold [4/5] ---
+2026-04-05 18:22:30,006 -  -> Testing on 157 unseen, normalized variations | Fold Accuracy: 98.73%
+2026-04-05 18:22:30,006 - 
+--- Fold [5/5] ---
+2026-04-05 18:22:32,763 -  -> Testing on 157 unseen, normalized variations | Fold Accuracy: 95.54%
+2026-04-05 18:22:32,763 - 
+====================================
+2026-04-05 18:22:32,763 - 🎉 FINAL 5-FOLD NORMALIZED ACCURACY: 97.32%
+2026-04-05 18:22:32,763 - ⏳ Total Time Taken: 0:00:14.936998
+2026-04-05 18:22:32,763 - ====================================
+2026-04-05 18:22:32,763 - 
+Training final deployable model on 100% of data...
+2026-04-05 18:22:37,109 - ✅ Final Model saved as bcnn_premium_final.pth
+2026-04-07 17:59:24,793 - Loading and Anatomically Normalizing all pose sequences...
+2026-04-07 17:59:29,718 - Total Normalized Sequences Loaded: 1010
+2026-04-07 17:59:29,774 - Training on device: cuda | Using 5-Fold Stratified CV
+2026-04-07 17:59:29,775 - 
+--- Fold [1/5] ---
+2026-04-07 17:59:34,566 -  -> Testing on 202 unseen, normalized variations | Fold Accuracy: 99.50%
+2026-04-07 17:59:34,566 - 
+--- Fold [2/5] ---
+2026-04-07 17:59:38,167 -  -> Testing on 202 unseen, normalized variations | Fold Accuracy: 99.50%
+2026-04-07 17:59:38,167 - 
+--- Fold [3/5] ---
+2026-04-07 17:59:41,784 -  -> Testing on 202 unseen, normalized variations | Fold Accuracy: 99.01%
+2026-04-07 17:59:41,784 - 
+--- Fold [4/5] ---
+2026-04-07 17:59:45,376 -  -> Testing on 202 unseen, normalized variations | Fold Accuracy: 100.00%
+2026-04-07 17:59:45,376 - 
+--- Fold [5/5] ---
+2026-04-07 17:59:48,948 -  -> Testing on 202 unseen, normalized variations | Fold Accuracy: 99.50%
+2026-04-07 17:59:48,948 - 
+====================================
+2026-04-07 17:59:48,948 - 🎉 FINAL 5-FOLD NORMALIZED ACCURACY: 99.50%
+2026-04-07 17:59:48,948 - ⏳ Total Time Taken: 0:00:19.174054
+2026-04-07 17:59:48,948 - ====================================
+2026-04-07 17:59:48,949 - 
+Training final deployable model on 100% of data...
+2026-04-07 17:59:54,533 - ✅ Final Model saved as bcnn_premium_final.pth
