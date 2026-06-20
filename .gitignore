@@ -35,6 +35,11 @@ checkpoints_sync/
 최종안1.md
 manuscript_draft.md
 
+# ---- Run logs (training/sweep output; noise for portfolio) ----
+*.log
+drop_log.txt
+mc_log.txt
+
 # ---- Python cache ----
 __pycache__/
 *.py[cod]
