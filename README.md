@@ -1,6 +1,6 @@
 # BCNN Squat Posture Classification
 
-> 📄 **Poster (KIISE / KCC 2026 게재 확정):** [KCC2026_poster.pdf](./KCC2026_poster.pdf)
+> 📄 **Poster (KIISE 2026 게재 확정):** [KIISE2026_poster.pdf](./KIISE2026_poster.pdf)
 > — 단일 RGB 카메라 스쿼트 자세 분석을 위한 MC-Dropout 기반 불확실성 추정 및 OOD 안전성 평가
 > · 이준호(제1저자·발표자), 강동준, 이경수(교신저자), 전북대학교 컴퓨터인공지능학부
 
