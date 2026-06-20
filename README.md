@@ -1,5 +1,9 @@
 # BCNN Squat Posture Classification
 
+> 📄 **Poster (KIISE / KCC 2026 게재 확정):** [KCC2026_poster.pdf](./KCC2026_poster.pdf)
+> — 단일 RGB 카메라 스쿼트 자세 분석을 위한 MC-Dropout 기반 불확실성 추정 및 OOD 안전성 평가
+> · 이준호(제1저자·발표자), 강동준, 이경수(교신저자), 전북대학교 컴퓨터인공지능학부
+
 이 프로젝트는 나중에 수집될 유튜브 CC 기반의 스쿼트 이미지 데이터를 분류하기 위한 Bayesian Convolutional Neural Network (BCNN) 시스템입니다.
 
 ## 핵심 요구사항 구현 내용
