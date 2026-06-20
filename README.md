@@ -50,3 +50,18 @@ python predict.py --model resnet18 --weights resnet18_squat_weights.pth --image_
 ```
 
 이 코드는 BCNN의 가장 중요한 메커니즘을 반영하여 "알 수 없는(Unknown) 동작"이나 "학습하지 않은 분포(Out-of-Distribution - OOD)" 데이터를 성공적으로 걸러낼 수 있도록 설계되었습니다. 향후 논문에서 "기존 ResNet 등의 모델은 신뢰도가 낮은 상태에서도 강제로 O/X 중 하나를 판단하여 오진출을 야기하지만, 제안하는 BCNN은 스스로의 불확실성을 평가하여 Unknown (분석 불가/재측정 요구)으로 보수적인(Safe) 판단을 할 수 있다"는 강력한 논거로 활용 가능합니다.
+
+## 저장소 구조 (Repository Structure)
+```
+.
+├── models/          # BCNN 및 베이스라인(ResNet18/VGG16/MobileNetV2) 모델 정의
+├── dataset.py       # ImageFolder 기반 데이터 로더
+├── train.py         # 통합 학습 엔트리포인트
+├── predict.py       # 불확실성 기반 O/X/Unknown 추론
+├── experiments/     # 논문 실험 코드: LOSO 학습·OOD 평가·벤치마크·ablation·threshold 분석
+├── plots/           # 논문 그림/표 생성 스크립트
+├── results/         # 실험 산출 결과(JSON) — experiments/ 스크립트가 읽고 씀
+├── visuals/         # 포스터/논문용 최종 그림 (스켈레톤·표·ablation·benchmark)
+└── utils/           # 데이터 전처리(영상→프레임, 스켈레톤 추출 등)
+```
+> 실험/플롯 스크립트는 **저장소 루트에서 실행**하세요 (예: `python experiments/ABLATION_MC_SAMPLES.py`). 결과 JSON 경로는 `results/` 기준으로 배선되어 있습니다. 학습 가중치(`*.pth`)와 데이터셋(`data/`, `extracted_*`)은 용량/재배포 문제로 저장소에서 제외되어 있어, 일부 스크립트는 해당 자산이 있어야 동작합니다.
